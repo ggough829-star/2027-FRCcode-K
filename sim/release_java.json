@@ -1,0 +1,21 @@
+[
+  {
+    "type": "java",
+    "name": "jar (in project Ignis_26_27)",
+    "extensions": [
+      {
+        "name": "Sim GUI",
+        "libName": "C:\\This is the code for 2026-27\\Ignis_26_27\\build\\jni\\release\\halsim_gui.dll",
+        "defaultEnabled": true
+      },
+      {
+        "name": "Use Real DriverStation",
+        "libName": "C:\\This is the code for 2026-27\\Ignis_26_27\\build\\jni\\release\\halsim_ds_socket.dll",
+        "defaultEnabled": false
+      }
+    ],
+    "environment": {},
+    "libraryDir": "C:\\This is the code for 2026-27\\Ignis_26_27\\build\\jni\\release",
+    "mainClassName": "frc.robot.Main"
+  }
+]
